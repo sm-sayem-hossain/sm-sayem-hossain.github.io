@@ -56,13 +56,13 @@ export default function Hero() {
           </div>
 
           {/* Body Content Area */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-0 items-center justify-center flex-grow py-8 lg:py-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-0 items-center justify-center flex-grow py-6 sm:py-8 lg:py-6 relative z-10">
             
             {/* Left Content Column */}
-            <div className="lg:col-span-6 flex flex-row items-center relative lg:pl-[14%]">
+            <div className="lg:col-span-6 flex flex-col-reverse sm:flex-row items-center relative lg:pl-[14%] order-2 lg:order-1">
               
-              {/* Vertical Social Icon Stack */}
-              <div className="flex flex-col items-center gap-6 sm:gap-8 text-zinc-400 mr-8 sm:mr-12 lg:mr-0 lg:absolute lg:left-0 lg:top-1/2 lg:-translate-y-1/2">
+              {/* Social Icon Stack: horizontal row on mobile, vertical stack on sm+ */}
+              <div className="flex flex-row sm:flex-col items-center justify-center gap-6 sm:gap-8 text-zinc-400 mt-6 sm:mt-0 sm:mr-10 lg:mr-0 lg:absolute lg:left-0 lg:top-1/2 lg:-translate-y-1/2">
                 <a
                   href="https://github.com/sm-sayem-hossain"
                   target="_blank"
@@ -146,23 +146,23 @@ export default function Hero() {
               </div>
 
               {/* Main Text Content */}
-              <div className="flex flex-col items-start lg:pl-10">
-                <div className="flex items-center gap-2 text-zinc-400 text-sm font-semibold tracking-wider uppercase mb-3">
+              <div className="flex flex-col items-center text-center sm:items-start sm:text-left lg:pl-10">
+                <div className="flex items-center gap-2 text-zinc-400 text-xs sm:text-sm font-semibold tracking-wider uppercase mb-3">
                   <span className="w-6 h-[1.5px] bg-zinc-400"></span>
                   <span>Hello</span>
                 </div>
                 
-                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] font-sans leading-[1.1] mb-4 text-white">
+                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] font-sans leading-[1.12] mb-3 sm:mb-4 text-white">
                   I&apos;m <span className="font-extrabold">S. M. Sayem Hossain</span>
                 </h1>
                 
-                <p className="text-zinc-400 text-sm sm:text-base md:text-lg mb-8 max-w-md font-medium leading-relaxed">
+                <p className="text-zinc-400 text-sm sm:text-base md:text-lg mb-6 sm:mb-8 max-w-md font-medium leading-relaxed">
                   Full Stack Developer.
                 </p>
                 
                 <a
                   href="#about"
-                  className="bg-brand-orange text-white px-8 py-3.5 rounded-lg font-bold text-sm hover:bg-brand-orange-light shadow-[0_8px_30px_rgba(224,100,49,0.3)] hover:shadow-[0_8px_30px_rgba(224,100,49,0.5)] transform hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 cursor-pointer inline-block"
+                  className="bg-brand-orange text-white px-7 sm:px-8 py-3 sm:py-3.5 rounded-lg font-bold text-sm hover:bg-brand-orange-light shadow-[0_8px_30px_rgba(224,100,49,0.3)] hover:shadow-[0_8px_30px_rgba(224,100,49,0.5)] transform hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 cursor-pointer inline-block"
                 >
                   About me
                 </a>
@@ -170,7 +170,7 @@ export default function Hero() {
             </div>
 
             {/* Right Illustration Column */}
-            <div className="lg:col-span-6 flex items-center justify-center relative w-full mt-8 lg:mt-0">
+            <div className="lg:col-span-6 flex items-center justify-center relative w-full mt-2 sm:mt-4 lg:mt-0 order-1 lg:order-2">
               {/* Blurred Decorative Hexagon behind character's head */}
               <DecorativeHexagon
                 size={140}
@@ -178,14 +178,14 @@ export default function Hero() {
               />
 
               {/* Character Illustration */}
-              <CharacterIllustration className="w-[85%] sm:w-[65%] lg:w-full max-w-[420px]" />
+              <CharacterIllustration className="w-[62%] max-w-[230px] sm:w-[65%] sm:max-w-[340px] lg:w-full lg:max-w-[420px]" />
             </div>
 
           </div>
 
           {/* Footer Area with Scroll Down Text */}
-          <div className="relative z-10 flex items-center h-16 mt-6 lg:mt-0">
-            <div className="flex flex-col items-center gap-2 select-none absolute left-0 bottom-0">
+          <div className="relative z-10 hidden sm:flex items-center sm:justify-start sm:h-16 sm:mt-6 lg:mt-0">
+            <div className="flex flex-col items-center gap-2 select-none sm:absolute sm:left-0 sm:bottom-0">
               <span 
                 className="text-[9px] sm:text-[10px] tracking-[0.25em] text-zinc-500 uppercase font-bold"
                 style={{ writingMode: "vertical-rl", transform: "rotate(180deg)" }}
@@ -197,7 +197,7 @@ export default function Hero() {
           </div>
 
           {/* Sunglasses Emoji Badge - Floating on Card Border Right */}
-          <div className="absolute right-[-24px] top-[26%] lg:top-[28%] z-20 w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-2xl border border-zinc-200 hover:scale-110 active:scale-95 transition-all duration-300 select-none group">
+          <div className="hidden sm:flex absolute right-[-24px] top-[26%] lg:top-[28%] z-20 w-12 h-12 rounded-full bg-white items-center justify-center shadow-2xl border border-zinc-200 hover:scale-110 active:scale-95 transition-all duration-300 select-none group">
             {/* Sunglasses Emoji Details */}
             <svg
               viewBox="0 0 24 24"
