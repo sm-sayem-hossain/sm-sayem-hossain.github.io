@@ -37,15 +37,15 @@ export default function BlogPosts() {
         Competitive Programming &amp; Profiles
       </h2>
 
-      {/* Profile Cards Grid / Scroll Row */}
-      <div className="flex flex-row md:grid md:grid-cols-3 gap-6 overflow-x-auto md:overflow-x-visible pb-4 md:pb-0 scrollbar-thin scrollbar-thumb-zinc-800 scrollbar-track-transparent">
+      {/* Profile Cards Grid: stacked on mobile, 3 columns on desktop */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
         {profiles.map((profile, index) => (
           <a
             key={index}
             href={profile.link}
             target="_blank"
             rel="noopener noreferrer"
-            className="group min-w-[260px] md:min-w-0 flex-grow flex-shrink-0 flex flex-col justify-between rounded-2xl border border-zinc-800/60 bg-brand-card/50 p-6 hover:border-brand-orange/40 hover:-translate-y-1 transition-all duration-300 cursor-pointer relative min-h-[140px]"
+            className="group w-full flex flex-col justify-between rounded-2xl border border-zinc-800/60 bg-brand-card/50 p-6 hover:border-brand-orange/40 hover:-translate-y-1 transition-all duration-300 cursor-pointer relative min-h-[130px] sm:min-h-[140px]"
           >
             <div>
               <span className="text-[11px] sm:text-xs text-brand-orange font-bold uppercase tracking-wider block mb-2">
