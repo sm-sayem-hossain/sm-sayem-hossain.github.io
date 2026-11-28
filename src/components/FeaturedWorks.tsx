@@ -11,10 +11,10 @@ interface Project {
 export default function FeaturedWorks() {
   const projects: Project[] = [
     {
-      title: "Outliers",
+      title: "AdvoTech",
       description:
         "AI-native legal intelligence & advocate marketplace for Bangladesh Law.",
-      link: "https://outliers-omega.vercel.app",
+      link: "https://advotech-copilot.vercel.app",
     },
     {
       title: "CPAgent",
@@ -32,7 +32,7 @@ export default function FeaturedWorks() {
       title: "nexus-rescue",
       description:
         "Disaster Rescue Route Optimizer with real-time hazard management.",
-      link: "https://sm-sayem-hossain.github.io/nexus-rescue/",
+      link: "https://github.com/sm-sayem-hossain/nexus-rescue",
     },
   ];
 
